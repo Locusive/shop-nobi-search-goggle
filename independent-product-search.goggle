@@ -1,0 +1,13 @@
+! name: Independent Product Search by Shop Nobi
+! description: A transparent shopping lens that brings independent store pages and Shop Nobi product-search pages forward. Shop Nobi may earn a commission from store links.
+! public: true
+! author: Shop Nobi
+! homepage: https://nobi.ai/shop?utm_source=brave_goggles&utm_campaign=independent_search_goggle_20261129
+
+! Keep ordinary Brave results; do not discard other sources.
+|https://nobi.ai/shop/s/$boost=5
+|https://nobi.ai/shop$boost=2
+$boost=3,site=bookshop.org
+$boost=3,site=oaktownspiceshop.com
+$boost=3,site=jacquestorres.com
+$boost=3,site=uncommongoods.com
